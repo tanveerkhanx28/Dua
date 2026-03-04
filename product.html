@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Dua Abaya Palace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">Dua <span>Abaya</span> Palace</a>
+            <ul class="navbar-menu">
+                <li><a href="index.html" class="navbar-link">Home</a></li>
+                <li><a href="shop.html" class="navbar-link active">Shop</a></li>
+                <li><a href="about.html" class="navbar-link">About</a></li>
+                <li><a href="contact.html" class="navbar-link">Contact</a></li>
+            </ul>
+            <div class="navbar-actions">
+                <button class="navbar-icon search-toggle"><i class="fas fa-search"></i></button>
+                <button class="navbar-icon theme-toggle" onclick="toggleTheme()">🌙</button>
+                <a href="account.html" class="navbar-icon"><i class="fas fa-user"></i></a>
+                <a href="cart.html" class="navbar-icon"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+                <button class="navbar-toggle"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+        <div class="search-bar"><form action="shop.html"><input type="text" placeholder="Search..."><button><i class="fas fa-search"></i></button></form></div>
+    </nav>
+    <div class="mobile-menu"><button class="mobile-menu-close"><i class="fas fa-times"></i></button><ul><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="mobile-overlay"></div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li>Product Details</li>
+        </ul>
+    </div>
+
+    <!-- Product Detail -->
+    <section class="product-detail-page">
+        <div class="product-detail-container">
+            <div class="product-detail-grid" id="productDetailGrid">
+                <!-- Product detail will be rendered by JS -->
+            </div>
+            
+            <!-- Product Tabs -->
+            <div class="product-tabs">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="description">Description</button>
+                    <button class="tab-btn" data-tab="reviews">Reviews</button>
+                    <button class="tab-btn" data-tab="shipping">Shipping Info</button>
+                </div>
+                
+                <div class="tab-content active" id="description">
+                    <h3>Product Description</h3>
+                    <p id="productDescription">This exquisite abaya is crafted from premium quality fabric, designed to provide both elegance and comfort. Perfect for any occasion, from casual gatherings to formal events.</p>
+                    <p>Features:</p>
+                    <ul>
+                        <li>Premium quality fabric</li>
+                        <li>Available in multiple sizes</li>
+                        <li>Easy to care for</li>
+                        <li>Modest and elegant design</li>
+                    </ul>
+                </div>
+                
+                <div class="tab-content" id="reviews">
+                    <h3>Customer Reviews</h3>
+                    <div class="testimonials-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">★★★★★</div>
+                            <p class="testimonial-text">Absolutely beautiful! The quality is amazing and fits perfectly.</p>
+                            <div class="testimonial-author"><div><h4>Sarah A.</h4><span>Verified Buyer</span></div></div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">★★★★★</div>
+                            <p class="testimonial-text">Love this abaya! Very comfortable and elegant.</p>
+                            <div class="testimonial-author"><div><h4>Amina K.</h4><span>Verified Buyer</span></div></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="shipping">
+                    <h3>Shipping Information</h3>
+                    <p>We offer free shipping on orders over $150. Standard delivery takes 5-7 business days. Express shipping available for an additional fee.</p>
+                    <p>For returns, please refer to our Returns Policy page. Items must be unworn with tags attached.</p>
+                </div>
+            </div>
+            
+            <!-- Related Products -->
+            <div class="products-section">
+                <div class="section-title">
+                    <h2>Related Products</h2>
+                </div>
+                <div class="products-grid" id="relatedProductsGrid"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section"><h3>Dua Abaya Palace</h3><p>Elegant modest fashion.</p><div class="footer-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div></div>
+            <div class="footer-section"><h3>Quick Links</h3><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+            <div class="footer-section"><h3>Customer Service</h3><ul class="footer-links"><li><a href="#">Shipping Policy</a></li><li><a href="#">Returns</a></li><li><a href="#">FAQs</a></li></ul></div>
+            <div class="footer-section"><h3>Contact</h3><ul class="footer-links"><li>Lalitpur, U.P.</li><li>+91 9415153294</li><li>tabassumnadeem.ltp@gmail.com</li></ul></div>
+        </div>
+        <div class="footer-bottom"><p>© 2024 Dua Abaya Palace. All rights reserved.</p></div>
+    </footer>
+
+    <div class="toast"></div>
+    <button class="scroll-top" onclick="scrollToTop()"><i class="fas fa-chevron-up"></i></button>
+    <a href="https://wa.me/9415153294" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initializeApp();
+            loadProductDetail();
+        });
+
+        function loadProductDetail() {
+            const params = new URLSearchParams(window.location.search);
+            const productId = parseInt(params.get('id')) || 1;
+            const product = getProductById(productId);
+            
+            if (product) {
+                document.getElementById('productDescription').textContent = product.description;
+                renderProductDetail(product);
+                renderRelatedProducts(product.category);
+            }
+        }
+
+        function renderProductDetail(product) {
+            const grid = document.getElementById('productDetailGrid');
+            grid.innerHTML = `
+                <div class="product-gallery">
+                    <div class="product-main-image">
+                        <img src="${product.image}" alt="${product.name}">
+                    </div>
+                    <div class="product-thumbnails">
+                        ${product.images.map((img, i) => `<div class="product-thumbnail ${i === 0 ? 'active' : ''}"><img src="${img}" alt=""></div>`).join('')}
+                    </div>
+                </div>
+                <div class="product-detail-info">
+                    <span class="product-detail-category">${product.category}</span>
+                    <h1 class="product-detail-title">${product.name}</h1>
+                    <div class="product-detail-price">
+                        <span class="current price-convert" data-price="${product.price}">${formatPrice(product.price)}</span>
+                        ${product.originalPrice ? `<span class="original price-convert" data-price="${product.originalPrice}">${formatPrice(product.originalPrice)}</span>` : ''}
+                        ${product.originalPrice ? `<span class="discount">-${Math.round((1 - product.price / product.originalPrice) * 100)}%</span>` : ''}
+                    </div>
+                    <p class="product-detail-description">${product.description}</p>
+                    
+                    <div class="product-options">
+                        <div class="product-option">
+                            <label>Size:</label>
+                            <div class="size-options">
+                                ${product.sizes.map((s, i) => `<div class="size-option ${i === 0 ? 'active' : ''}" data-size="${s}">${s}</div>`).join('')}
+                            </div>
+                        </div>
+                        <div class="product-option">
+                            <label>Color:</label>
+                            <div class="color-options">
+                                ${product.colors.map((c, i) => `<div class="color-option ${i === 0 ? 'active' : ''}" data-color="${c}" style="background: ${c.toLowerCase()}"></div>`).join('')}
+                            </div>
+                        </div>
+                        <div class="product-option">
+                            <label>Quantity:</label>
+                            <div class="product-quantity">
+                                <div class="quantity-selector">
+                                    <button onclick="updateDetailQuantity(-1)">−</button>
+                                    <span id="detailQuantity">1</span>
+                                    <button onclick="updateDetailQuantity(1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-actions-detail">
+                        <button class="btn btn-primary" onclick="addToCartFromDetail(${product.id})">Add to Cart</button>
+                        <button class="btn btn-secondary" onclick="toggleWishlist(${product.id})"><i class="fas fa-heart"></i></button>
+                    </div>
+                    
+                    <div class="product-meta">
+                        <div class="product-meta-item"><strong>SKU:</strong> <span>ABAYA-${product.id}001</span></div>
+                        <div class="product-meta-item"><strong>Category:</strong> <span>${product.category}</span></div>
+                        <div class="product-meta-item"><strong>Fabric:</strong> <span>${product.fabric}</span></div>
+                        <div class="product-meta-item"><strong>Tags:</strong> <span>Modest Fashion, Abaya, Elegant</span></div>
+                    </div>
+                </div>
+            `;
+            
+            setupProductDetailOptions();
+            updatePrices();
+        }
+
+        function renderRelatedProducts(category) {
+            const related = products.filter(p => p.category === category).slice(0, 4);
+            document.getElementById('relatedProductsGrid').innerHTML = related.map(p => createProductCard(p)).join('');
+            updateWishlistButtons();
+        }
+
+        let detailQuantity = 1;
+        let selectedSize = 'S';
+        let selectedColor = 'Black';
+
+        function updateDetailQuantity(change) {
+            detailQuantity = Math.max(1, detailQuantity + change);
+            document.getElementById('detailQuantity').textContent = detailQuantity;
+        }
+
+        function setupProductDetailOptions() {
+            document.querySelectorAll('.size-option').forEach(opt => {
+                opt.addEventListener('click', function() {
+                    document.querySelectorAll('.size-option').forEach(o => o.classList.remove('active'));
+                    this.classList.add('active');
+                    selectedSize = this.dataset.size;
+                });
+            });
+            document.querySelectorAll('.color-option').forEach(opt => {
+                opt.addEventListener('click', function() {
+                    document.querySelectorAll('.color-option').forEach(o => o.classList.remove('active'));
+                    this.classList.add('active');
+                    selectedColor = this.dataset.color;
+                });
+            });
+        }
+
+        function addToCartFromDetail(productId) {
+            addToCart(productId, selectedSize, selectedColor, detailQuantity);
+        }
+
+        function toggleWishlist(productId) {
+            if (isInWishlist(productId)) {
+                removeFromWishlist(productId);
+            } else {
+                addToWishlist(productId);
+            }
+        }
+        
+        window.updateDetailQuantity = updateDetailQuantity;
+        window.addToCartFromDetail = addToCartFromDetail;
+        window.toggleWishlist = toggleWishlist;
+    </script>
+</body>
+</html>
